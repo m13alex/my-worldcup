@@ -1,0 +1,87 @@
+# Полные составы пяти европейских чемпионатов — 19.12.2026
+
+Добавлены 74 клуба сезона 2026/27. Составы и номера взяты из опубликованных заявок FotMob, эмблемы встроены в HTML, фотографии связаны с идентификаторами игроков.
+Для новых клубов рейтинги рассчитаны по доступной оценке стоимости состава и месту в таблице; это игровые значения. При отсутствующем или повторяющемся номере назначен свободный игровой номер.
+
+## Таблицы участников
+- АПЛ (20 клубов): https://www.fotmob.com/leagues/47/table/premier-league
+- Бундеслига (18 клубов): https://www.fotmob.com/leagues/54/table/bundesliga
+- Ла Лига (20 клубов): https://www.fotmob.com/leagues/87/table/laliga
+- Серия А (20 клубов): https://www.fotmob.com/leagues/55/table/serie-a
+- Лига 1 (18 клубов): https://www.fotmob.com/leagues/53/overview/ligue-1?season=2026-2027
+
+## Добавленные клубы
+- Брайтон — АПЛ, 30 игроков: https://www.fotmob.com/teams/10204/squad/brighton-hove-albion https://www.fotmob.com/en-GB/teams/10204/squad/brighton-hove-albion
+- Брентфорд — АПЛ, 28 игроков: https://www.fotmob.com/teams/9937/squad/brentford https://www.fotmob.com/en-GB/teams/9937/squad/brentford
+- Халл Сити — АПЛ, 33 игроков: https://www.fotmob.com/teams/8667/squad/hull-city https://www.fotmob.com/en-GB/teams/8667/squad/hull-city
+- Лидс Юнайтед — АПЛ, 24 игроков: https://www.fotmob.com/teams/8463/squad/leeds-united https://www.fotmob.com/en-GB/teams/8463/squad/leeds-united
+- Астон Вилла — АПЛ, 27 игроков: https://www.fotmob.com/teams/10252/squad/aston-villa https://www.fotmob.com/en-GB/teams/10252/squad/aston-villa
+- Борнмут — АПЛ, 30 игроков: https://www.fotmob.com/teams/8678/squad/afc-bournemouth https://www.fotmob.com/en-GB/teams/8678/squad/afc-bournemouth
+- Эвертон — АПЛ, 21 игроков: https://www.fotmob.com/teams/8668/squad/everton https://www.fotmob.com/en-GB/teams/8668/squad/everton
+- Ноттингем Форест — АПЛ, 24 игроков: https://www.fotmob.com/teams/10203/squad/nottingham-forest https://www.fotmob.com/en-GB/teams/10203/squad/nottingham-forest
+- Ковентри Сити — АПЛ, 29 игроков: https://www.fotmob.com/teams/8669/squad/coventry-city https://www.fotmob.com/en-GB/teams/8669/squad/coventry-city
+- Фулхэм — АПЛ, 25 игроков: https://www.fotmob.com/teams/9879/squad/fulham https://www.fotmob.com/en-GB/teams/9879/squad/fulham
+- Сандерленд — АПЛ, 30 игроков: https://www.fotmob.com/teams/8472/squad/sunderland https://www.fotmob.com/en-GB/teams/8472/squad/sunderland
+- Ипсвич Таун — АПЛ, 28 игроков: https://www.fotmob.com/teams/9902/squad/ipswich-town https://www.fotmob.com/en-GB/teams/9902/squad/ipswich-town
+- Кристал Пэлас — АПЛ, 28 игроков: https://www.fotmob.com/teams/9826/squad/crystal-palace https://www.fotmob.com/en-GB/teams/9826/squad/crystal-palace
+- Фрайбург — Бундеслига, 25 игроков: https://www.fotmob.com/teams/8358/squad/freiburg https://www.fotmob.com/en-GB/teams/8358/squad/freiburg
+- РБ Лейпциг — Бундеслига, 26 игроков: https://www.fotmob.com/teams/178475/squad/rb-leipzig https://www.fotmob.com/en-GB/teams/178475/squad/rb-leipzig
+- Эльверсберг — Бундеслига, 27 игроков: https://www.fotmob.com/teams/8232/squad/elversberg https://www.fotmob.com/en-GB/teams/8232/squad/elversberg
+- Айнтрахт Франкфурт — Бундеслига, 24 игроков: https://www.fotmob.com/teams/9810/squad/eintracht-frankfurt https://www.fotmob.com/en-GB/teams/9810/squad/eintracht-frankfurt
+- Вердер — Бундеслига, 26 игроков: https://www.fotmob.com/teams/8697/squad/werder-bremen https://www.fotmob.com/en-GB/teams/8697/squad/werder-bremen
+- Майнц 05 — Бундеслига, 24 игроков: https://www.fotmob.com/teams/9905/squad/mainz-05 https://www.fotmob.com/en-GB/teams/9905/squad/mainz-05
+- Аугсбург — Бундеслига, 22 игроков: https://www.fotmob.com/teams/8406/squad/augsburg https://www.fotmob.com/en-GB/teams/8406/squad/augsburg
+- Штутгарт — Бундеслига, 24 игроков: https://www.fotmob.com/teams/10269/squad/vfb-stuttgart https://www.fotmob.com/en-GB/teams/10269/squad/vfb-stuttgart
+- Гамбург — Бундеслига, 23 игроков: https://www.fotmob.com/teams/9790/squad/hamburger-sv https://www.fotmob.com/en-GB/teams/9790/squad/hamburger-sv
+- Кёльн — Бундеслига, 26 игроков: https://www.fotmob.com/teams/8722/squad/1-fc-koln https://www.fotmob.com/en-GB/teams/8722/squad/1-fc-koln
+- Падерборн — Бундеслига, 25 игроков: https://www.fotmob.com/teams/8460/squad/paderborn https://www.fotmob.com/en-GB/teams/8460/squad/paderborn
+- Хоффенхайм — Бундеслига, 23 игроков: https://www.fotmob.com/teams/8226/squad/hoffenheim https://www.fotmob.com/en-GB/teams/8226/squad/hoffenheim
+- Шальке 04 — Бундеслига, 26 игроков: https://www.fotmob.com/teams/10189/squad/schalke-04 https://www.fotmob.com/en-GB/teams/10189/squad/schalke-04
+- Унион Берлин — Бундеслига, 29 игроков: https://www.fotmob.com/teams/8149/squad/union-berlin https://www.fotmob.com/en-GB/teams/8149/squad/union-berlin
+- Боруссия Мёнхенгладбах — Бундеслига, 28 игроков: https://www.fotmob.com/teams/9788/squad/borussia-monchengladbach https://www.fotmob.com/en-GB/teams/9788/squad/borussia-monchengladbach
+- Реал Бетис — Ла Лига, 25 игроков: https://www.fotmob.com/teams/8603/squad/real-betis https://www.fotmob.com/en-GB/teams/8603/squad/real-betis
+- Севилья — Ла Лига, 24 игроков: https://www.fotmob.com/teams/8302/squad/sevilla https://www.fotmob.com/en-GB/teams/8302/squad/sevilla
+- Реал Сосьедад — Ла Лига, 24 игроков: https://www.fotmob.com/teams/8560/squad/real-sociedad https://www.fotmob.com/en-GB/teams/8560/squad/real-sociedad
+- Алавес — Ла Лига, 24 игроков: https://www.fotmob.com/teams/9866/squad/deportivo-alaves https://www.fotmob.com/en-GB/teams/9866/squad/deportivo-alaves
+- Расинг Сантандер — Ла Лига, 24 игроков: https://www.fotmob.com/teams/8696/squad/racing-santander https://www.fotmob.com/en-GB/teams/8696/squad/racing-santander
+- Депортиво Ла-Корунья — Ла Лига, 26 игроков: https://www.fotmob.com/teams/9783/squad/deportivo-coruna https://www.fotmob.com/en-GB/teams/9783/squad/deportivo-coruna
+- Осасуна — Ла Лига, 23 игроков: https://www.fotmob.com/teams/8371/squad/osasuna https://www.fotmob.com/en-GB/teams/8371/squad/osasuna
+- Эспаньол — Ла Лига, 25 игроков: https://www.fotmob.com/teams/8558/squad/espanyol https://www.fotmob.com/en-GB/teams/8558/squad/espanyol
+- Райо Вальекано — Ла Лига, 27 игроков: https://www.fotmob.com/teams/8370/squad/rayo-vallecano https://www.fotmob.com/en-GB/teams/8370/squad/rayo-vallecano
+- Валенсия — Ла Лига, 28 игроков: https://www.fotmob.com/teams/10267/squad/valencia https://www.fotmob.com/en-GB/teams/10267/squad/valencia
+- Сельта — Ла Лига, 25 игроков: https://www.fotmob.com/teams/9910/squad/celta-vigo https://www.fotmob.com/en-GB/teams/9910/squad/celta-vigo
+- Леванте — Ла Лига, 24 игроков: https://www.fotmob.com/teams/8581/squad/levante https://www.fotmob.com/en-GB/teams/8581/squad/levante
+- Хетафе — Ла Лига, 25 игроков: https://www.fotmob.com/teams/8305/squad/getafe https://www.fotmob.com/en-GB/teams/8305/squad/getafe
+- Эльче — Ла Лига, 26 игроков: https://www.fotmob.com/teams/10268/squad/elche https://www.fotmob.com/en-GB/teams/10268/squad/elche
+- Малага — Ла Лига, 27 игроков: https://www.fotmob.com/teams/9864/squad/malaga https://www.fotmob.com/en-GB/teams/9864/squad/malaga
+- Лацио — Серия А, 33 игроков: https://www.fotmob.com/teams/8543/squad/lazio https://www.fotmob.com/en-GB/teams/8543/squad/lazio
+- Рома — Серия А, 26 игроков: https://www.fotmob.com/teams/8686/squad/roma https://www.fotmob.com/en-GB/teams/8686/squad/roma
+- Комо — Серия А, 33 игроков: https://www.fotmob.com/teams/10171/squad/como https://www.fotmob.com/en-GB/teams/10171/squad/como
+- Фрозиноне — Серия А, 31 игроков: https://www.fotmob.com/teams/9891/squad/frosinone https://www.fotmob.com/en-GB/teams/9891/squad/frosinone
+- Болонья — Серия А, 30 игроков: https://www.fotmob.com/teams/9857/squad/bologna https://www.fotmob.com/en-GB/teams/9857/squad/bologna
+- Аталанта — Серия А, 29 игроков: https://www.fotmob.com/teams/8524/squad/atalanta https://www.fotmob.com/en-GB/teams/8524/squad/atalanta
+- Дженоа — Серия А, 32 игроков: https://www.fotmob.com/teams/10233/squad/genoa https://www.fotmob.com/en-GB/teams/10233/squad/genoa
+- Кальяри — Серия А, 32 игроков: https://www.fotmob.com/teams/8529/squad/cagliari https://www.fotmob.com/en-GB/teams/8529/squad/cagliari
+- Торино — Серия А, 30 игроков: https://www.fotmob.com/teams/9804/squad/torino https://www.fotmob.com/en-GB/teams/9804/squad/torino
+- Монца — Серия А, 31 игроков: https://www.fotmob.com/teams/6504/squad/monza https://www.fotmob.com/en-GB/teams/6504/squad/monza
+- Парма — Серия А, 31 игроков: https://www.fotmob.com/teams/10167/squad/parma https://www.fotmob.com/en-GB/teams/10167/squad/parma
+- Лечче — Серия А, 34 игроков: https://www.fotmob.com/teams/9888/squad/lecce https://www.fotmob.com/en-GB/teams/9888/squad/lecce
+- Фиорентина — Серия А, 30 игроков: https://www.fotmob.com/teams/8535/squad/fiorentina https://www.fotmob.com/en-GB/teams/8535/squad/fiorentina
+- Сассуоло — Серия А, 35 игроков: https://www.fotmob.com/teams/7943/squad/sassuolo https://www.fotmob.com/en-GB/teams/7943/squad/sassuolo
+- Венеция — Серия А, 36 игроков: https://www.fotmob.com/teams/7881/squad/venezia https://www.fotmob.com/en-GB/teams/7881/squad/venezia
+- Удинезе — Серия А, 30 игроков: https://www.fotmob.com/teams/8600/squad/udinese https://www.fotmob.com/en-GB/teams/8600/squad/udinese
+- Париж — Лига 1, 25 игроков: https://www.fotmob.com/teams/6379/squad/paris-fc https://www.fotmob.com/en-GB/teams/6379/squad/paris-fc
+- Лион — Лига 1, 24 игроков: https://www.fotmob.com/teams/9748/squad/lyon https://www.fotmob.com/en-GB/teams/9748/squad/lyon
+- Ренн — Лига 1, 22 игроков: https://www.fotmob.com/teams/9851/squad/rennes https://www.fotmob.com/en-GB/teams/9851/squad/rennes
+- Лилль — Лига 1, 22 игроков: https://www.fotmob.com/teams/8639/squad/lille https://www.fotmob.com/en-GB/teams/8639/squad/lille
+- Лорьян — Лига 1, 25 игроков: https://www.fotmob.com/teams/8689/squad/lorient https://www.fotmob.com/en-GB/teams/8689/squad/lorient
+- Брест — Лига 1, 21 игроков: https://www.fotmob.com/teams/8521/squad/brest https://www.fotmob.com/en-GB/teams/8521/squad/brest
+- Ланс — Лига 1, 29 игроков: https://www.fotmob.com/teams/8588/squad/lens https://www.fotmob.com/en-GB/teams/8588/squad/lens
+- Ницца — Лига 1, 31 игроков: https://www.fotmob.com/teams/9831/squad/nice https://www.fotmob.com/en-GB/teams/9831/squad/nice
+- Тулуза — Лига 1, 21 игроков: https://www.fotmob.com/teams/9941/squad/toulouse https://www.fotmob.com/en-GB/teams/9941/squad/toulouse
+- Ле-Ман — Лига 1, 26 игроков: https://www.fotmob.com/teams/8682/squad/le-mans https://www.fotmob.com/en-GB/teams/8682/squad/le-mans
+- Труа — Лига 1, 21 игроков: https://www.fotmob.com/teams/10242/squad/troyes https://www.fotmob.com/en-GB/teams/10242/squad/troyes
+- Страсбур — Лига 1, 27 игроков: https://www.fotmob.com/teams/9848/squad/strasbourg https://www.fotmob.com/en-GB/teams/9848/squad/strasbourg
+- Осер — Лига 1, 22 игроков: https://www.fotmob.com/teams/8583/squad/auxerre https://www.fotmob.com/en-GB/teams/8583/squad/auxerre
+- Анже — Лига 1, 22 игроков: https://www.fotmob.com/teams/8121/squad/angers https://www.fotmob.com/en-GB/teams/8121/squad/angers
+- Гавр — Лига 1, 32 игроков: https://www.fotmob.com/teams/9746/squad/le-havre https://www.fotmob.com/en-GB/teams/9746/squad/le-havre

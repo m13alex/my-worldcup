@@ -1,0 +1,149 @@
+
+# 19.12.2026 — обновление составов
+
+- Добавлены четыре недостающих клуба РПЛ: Оренбург, Акрон, Родина и Факел. Состав лиги проверен по [РФС](https://www.rfs.ru/subject/1/documents/preview?documentId=1870#page=100).
+- Обновлены составы 136 команд: 56 футбольных клубов, 48 сборных и 32 хоккейные команды. Сохранены рейтинги прежних клубов, для четырёх новых клубов заданы игровые оценки силы.
+- Клубные футбольные заявки сверены с опубликованными списками сезона 2026/27, в основном за 18–19 декабря. Сборные — по последним доступным вызовам, преимущественно ноябрьским и декабрьским. Для Египта доступен более ранний осенний список.
+- КХЛ использует списки игроков сезона 2026/27; НХЛ — опубликованные декабрьские составы или заявки недавних матчей. Списки могут включать резервистов и игроков с травмами.
+- Для сборных без опубликованных номеров использованы прежние свободные игровые номера или свободные игровые номера из базы. При конфликте номера в клубном источнике оставлен один игрок с более высокой игровой практикой, если статистика была доступна. Для двух сборных с повтором номера назначены свободные игровые номера.
+- Фотографии связаны только с совпавшими именами игроков; для остальных используется стандартная аватарка. Список старых турниров хранит исходные составы.
+
+## Источники по командам
+
+- Зенит: https://flashstats.ru/blog/football/sostav-zenit-st-petersburg-na-segodnya/
+- Спартак Москва: https://flashstats.ru/blog/football/sostav-spartak-moscow-na-segodnya/
+- ЦСКА Москва: https://flashstats.ru/blog/football/sostav-cska-moscow-na-segodnya/
+- Краснодар: https://flashstats.ru/blog/football/sostav-krasnodar-na-segodnya/
+- Динамо Москва: https://flashstats.ru/blog/football/sostav-dynamo-moscow-na-segodnya/
+- Локомотив Москва: https://flashstats.ru/blog/football/sostav-lokomotiv-moscow-na-segodnya/
+- Ростов: https://flashstats.ru/blog/football/sostav-fk-rostov-na-segodnya/
+- Рубин: https://flashstats.ru/blog/football/sostav-rubin-kazan-na-segodnya/
+- Крылья Советов: https://flashstats.ru/blog/football/sostav-krylya-sovetov-samara-na-segodnya/
+- Ахмат: https://flashstats.ru/blog/football/sostav-akhmat-grozny-na-segodnya/
+- Балтика: https://flashstats.ru/blog/football/sostav-baltika-na-segodnya/
+- Динамо Махачкала: https://flashstats.ru/blog/football/sostav-dynamo-makhachkala-na-segodnya/
+- Оренбург: https://flashstats.ru/blog/football/sostav-orenburg-na-segodnya/
+- Акрон: https://flashstats.ru/blog/football/sostav-akron-togliatti-na-segodnya/
+- Родина: https://flashstats.ru/blog/football/sostav-rodina-moscow-na-segodnya/
+- Факел: https://flashstats.ru/blog/football/sostav-fakel-voronezh-na-segodnya/
+- Реал Мадрид: https://flashstats.ru/blog/football/sostav-real-madrid-na-segodnya/
+- Барселона: https://flashstats.ru/blog/football/sostav-barcelona-na-segodnya/
+- Манчестер Сити: https://flashstats.ru/blog/football/sostav-manchester-city-na-segodnya/
+- Ливерпуль: https://flashstats.ru/blog/football/sostav-liverpool-na-segodnya/
+- Манчестер Юнайтед: https://flashstats.ru/blog/football/sostav-manchester-united-na-segodnya/
+- Челси: https://flashstats.ru/blog/football/sostav-chelsea-na-segodnya/
+- Тоттенхэм: https://flashstats.ru/blog/football/sostav-tottenham-na-segodnya/
+- Ньюкасл: https://flashstats.ru/blog/football/sostav-newcastle-utd-na-segodnya/
+- Бавария: https://flashstats.ru/blog/football/sostav-bayern-munich-na-segodnya/
+- ПСЖ: https://flashstats.ru/blog/football/sostav-psg-na-segodnya/
+- Милан: https://flashstats.ru/blog/football/sostav-ac-milan-na-segodnya/
+- Ювентус: https://flashstats.ru/blog/football/sostav-juventus-na-segodnya/
+- Наполи: https://flashstats.ru/blog/football/sostav-napoli-na-segodnya/
+- Бенфика: https://flashstats.ru/blog/football/sostav-benfica-na-segodnya/
+- Аякс: https://flashstats.ru/blog/football/sostav-ajax-na-segodnya/
+- Порту: https://flashstats.ru/blog/football/sostav-fc-porto-na-segodnya/
+- Галатасарай: https://flashstats.ru/blog/football/sostav-galatasaray-na-segodnya/
+- Фенербахче: https://flashstats.ru/blog/football/sostav-fenerbahce-na-segodnya/
+- Марсель: https://flashstats.ru/blog/football/sostav-marseille-na-segodnya/
+- Монако: https://flashstats.ru/blog/football/sostav-monaco-na-segodnya/
+- ПСВ: https://flashstats.ru/blog/football/sostav-psv-na-segodnya/
+- Фейеноорд: https://flashstats.ru/blog/football/sostav-feyenoord-na-segodnya/
+- Вильярреал: https://flashstats.ru/blog/football/sostav-villarreal-na-segodnya/
+- Atletico Madrid: https://gidstats.com/football/teams/530-atletico-madrid/
+- Arsenal: https://gidstats.com/football/teams/42-arsenal/
+- Borussia Dortmund: https://gidstats.com/football/teams/165-borussia-dortmund/
+- Bayer Leverkusen: https://gidstats.com/football/teams/168-bayer-leverkusen/
+- Flamengo: https://gidstats.com/football/teams/127-flamengo/
+- Palmeiras: https://gidstats.com/football/teams/121-palmeiras/
+- Botafogo: https://gidstats.com/football/teams/120-botafogo/
+- River Plate: https://gidstats.com/football/teams/435-river-plate/
+- Sporting CP: https://gidstats.com/football/teams/228-sporting-cp/
+- Inter Milan: https://www.inter.it/en/teams/first-team
+- São Paulo FC: https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_FC
+- Boca Juniors: https://en.wikipedia.org/wiki/Boca_Juniors
+- Celtic: https://www.celticfc.com/teams/
+- Athletic Bilbao: https://en.wikipedia.org/wiki/Athletic_Bilbao
+- Al Hilal: https://en.wikipedia.org/wiki/Al_Hilal_SFC
+- Inter Miami: https://en.wikipedia.org/wiki/Inter_Miami_CF
+- Al Nassr: https://en.wikipedia.org/wiki/Al_Nassr_FC
+- Argentina: https://en.wikipedia.org/wiki/Argentina_national_football_team
+- Brazil: https://en.wikipedia.org/wiki/Brazil_national_football_team
+- France: https://en.wikipedia.org/wiki/France_national_football_team
+- Spain: https://en.wikipedia.org/wiki/Spain_national_football_team
+- England: https://en.wikipedia.org/wiki/England_national_football_team
+- Portugal: https://en.wikipedia.org/wiki/Portugal_national_football_team
+- Germany: https://en.wikipedia.org/wiki/Germany_national_football_team
+- Netherlands: https://en.wikipedia.org/wiki/Netherlands_national_football_team
+- Belgium: https://en.wikipedia.org/wiki/Belgium_national_football_team
+- Croatia: https://en.wikipedia.org/wiki/Croatia_national_football_team
+- Uruguay: https://en.wikipedia.org/wiki/Uruguay_national_football_team
+- Colombia: https://en.wikipedia.org/wiki/Colombia_national_football_team
+- Morocco: https://en.wikipedia.org/wiki/Morocco_national_football_team
+- Switzerland: https://en.wikipedia.org/wiki/Switzerland_national_football_team
+- Mexico: https://en.wikipedia.org/wiki/Mexico_national_football_team
+- United States: https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team ; rewritten summary of https://en.wikipedia.org/wiki/United_States_men's_national_soccer_team
+- Canada: https://en.wikipedia.org/wiki/Canada_men%27s_national_soccer_team ; rewritten summary of https://en.wikipedia.org/wiki/Canada_men's_national_soccer_team
+- Japan: https://en.wikipedia.org/wiki/Japan_national_football_team
+- South Korea: https://en.wikipedia.org/wiki/South_Korea_national_football_team
+- Australia: https://en.wikipedia.org/wiki/Australia_men%27s_national_soccer_team ; rewritten summary of https://en.wikipedia.org/wiki/Australia_men's_national_soccer_team
+- Iran: https://en.wikipedia.org/wiki/Iran_national_football_team
+- Norway: https://en.wikipedia.org/wiki/Norway_national_football_team
+- Sweden: https://en.wikipedia.org/wiki/Sweden_men%27s_national_football_team ; rewritten summary of https://en.wikipedia.org/wiki/Sweden_men's_national_football_team
+- Austria: https://en.wikipedia.org/wiki/Austria_national_football_team
+- Scotland: https://en.wikipedia.org/wiki/Scotland_national_football_team
+- Czech Republic: https://en.wikipedia.org/wiki/Czech_Republic_national_football_team
+- Turkey: https://en.wikipedia.org/wiki/Turkey_national_football_team
+- Bosnia and Herzegovina: https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina_national_football_team
+- Senegal: https://en.wikipedia.org/wiki/Senegal_national_football_team
+- Ivory Coast: https://en.wikipedia.org/wiki/Ivory_Coast_national_football_team
+- Egypt: https://en.wikipedia.org/wiki/Egypt_national_football_team
+- Algeria: https://en.wikipedia.org/wiki/Algeria_national_football_team
+- Russia: https://en.wikipedia.org/wiki/Russia_national_football_team
+- Tunisia: https://en.wikipedia.org/wiki/Tunisia_national_football_team
+- South Africa: https://blog.sportpesa.co.za/2026/11/11/bafana-bafana-squad-november-2026/
+- Ecuador: https://en.wikipedia.org/wiki/Ecuador_national_football_team
+- Paraguay: https://en.wikipedia.org/wiki/Paraguay_national_football_team
+- Panama: https://www.futbolperuano.com/seleccion/noticias/panama-dio-a-conocer-su-lista-de-convocados-para-enfrentar-a-peru-615714
+- Haiti: https://www.ussoccer.com/stories/2026/11/usmnt/haiti-match-preview-miami-florida
+- Curaçao: https://en.wikipedia.org/wiki/Cura%C3%A7ao_national_football_team
+- New Zealand: https://en.wikipedia.org/wiki/New_Zealand_men%27s_national_football_team ; rewritten summary of https://en.wikipedia.org/wiki/New_Zealand_men's_national_football_team
+- Cape Verde: https://en.wikipedia.org/wiki/Cape_Verde_national_football_team
+- Qatar: https://www.olympic.qa/index.php/media-center/qatar-announce-squad-friendlies-against-australia-and-south-korea
+- Saudi Arabia: https://en.wikipedia.org/wiki/Saudi_Arabia_national_football_team
+- Iraq: https://en.wikipedia.org/wiki/Iraq_national_football_team
+- Jordan: https://en.wikipedia.org/wiki/Jordan_national_football_team
+- Uzbekistan: https://en.wikipedia.org/wiki/Uzbekistan_national_football_team
+- DR Congo: https://en.wikipedia.org/wiki/DR_Congo_national_football_team
+- СКА: https://www.sports.ru/hockey/club/ska/team/
+- ЦСКА: https://www.sports.ru/hockey/club/cska/team/
+- Динамо Москва: https://www.sports.ru/hockey/club/dinamo/team/
+- Спартак: https://www.sports.ru/hockey/club/spartak/team/
+- Локомотив Ярославль: https://www.sports.ru/hockey/club/lokomotiv-yaroslavl/team/
+- Ак Барс: https://www.sports.ru/hockey/club/ak-bars/team/
+- Металлург Магнитогорск: https://www.sports.ru/hockey/club/metallurg-magnitogorsk/team/
+- Авангард: https://www.sports.ru/hockey/club/avangard/team/
+- Трактор: https://www.sports.ru/hockey/club/traktor/team/
+- Торпедо Нижний Новгород: https://www.sports.ru/hockey/club/torpedo-nn/team/
+- Северсталь: https://www.sports.ru/hockey/club/severstal/team/
+- Салават Юлаев: https://www.sports.ru/hockey/club/salavat/team/
+- Автомобилист: https://www.sports.ru/hockey/club/avtomobilist/team/
+- Сибирь: https://www.sports.ru/hockey/club/sibir/team/
+- Адмирал: https://www.sports.ru/admiral/team/
+- Динамо Минск: https://www.sports.ru/hockey/club/dynamo-minsk/team/
+- Florida Panthers: https://sportonearth.com/sports/hockey/hockey/florida-panthers/
+- Edmonton Oilers: https://sportonearth.com/sports/hockey/hockey/edmonton-oilers/
+- Colorado Avalanche: https://sportonearth.com/sports/hockey/hockey/colorado-avalanche/
+- Dallas Stars: https://sportonearth.com/sports/hockey/hockey/dallas-stars/
+- Tampa Bay Lightning: https://sportonearth.com/sports/hockey/hockey/tampa-bay-lightning/
+- Washington Capitals: https://sportonearth.com/sports/hockey/hockey/washington-capitals/
+- Winnipeg Jets: https://sportonearth.com/sports/hockey/hockey/winnipeg-jets/
+- Pittsburgh Penguins: https://sportonearth.com/sports/hockey/hockey/pittsburgh-penguins/
+- Los Angeles Kings: https://sportonearth.com/sports/hockey/hockey/los-angeles-kings/
+- Vegas Golden Knights: https://www.nhl.com/scores/htmlreports/20262027/RO020566.HTM
+- Carolina Hurricanes: https://www.nhl.com/scores/htmlreports/20262027/RO020565.HTM
+- Toronto Maple Leafs: https://www.nhl.com/scores/htmlreports/20262027/RO020553.HTM
+- New York Rangers: https://www.nhl.com/scores/htmlreports/20262027/RO020547.HTM
+- Boston Bruins: https://www.nhl.com/scores/htmlreports/20262027/RO020527.HTM
+- New Jersey Devils: https://www.nhl.com/scores/htmlreports/20262027/RO020467.HTM
+- Minnesota Wild: https://www.nhl.com/scores/htmlreports/20262027/RO020564.HTM
+
